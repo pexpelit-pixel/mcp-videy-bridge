@@ -1,0 +1,5 @@
+# Required. Generate a long random value; do not commit this file.
+API_TOKEN="replace-with-a-long-random-secret"
+
+# Required if Videy needs a visitor ID for uploads.
+VIDEY_VISITOR_ID="replace-with-your-visitor-id"

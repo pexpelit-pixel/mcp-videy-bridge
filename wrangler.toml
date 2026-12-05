@@ -1,0 +1,14 @@
+name = "mcp-videy-bridge"
+main = "src/index.js"
+compatibility_date = "2026-12-05"
+
+[vars]
+PUBLIC_BASE_URL = "https://mcp-videy-bridge.maassalogi.workers.dev"
+VIDEY_UPLOAD_URL = "https://videy.co/api/upload"
+VIDEY_UPLOAD_FIELD = "file"
+MAX_VIDEO_MIB = "95"
+CORS_ORIGIN = "*"
+
+[[kv_namespaces]]
+binding = "VIDEOS_KV"
+id = "f9f5a986aff9482fb9ee4f3be10c5cfa"
