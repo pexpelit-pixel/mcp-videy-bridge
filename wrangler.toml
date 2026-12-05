@@ -1,6 +1,8 @@
+
 name = "mcp-videy-bridge"
 main = "src/index.js"
 compatibility_date = "2026-12-05"
+compatibility_flags = ["nodejs_compat"]
 
 [vars]
 PUBLIC_BASE_URL = "https://mcp-videy-bridge.maassalogi.workers.dev"
